@@ -1,0 +1,18 @@
+{
+  "name": "whatsapp-multi-group-relayer",
+  "version": "1.0.0",
+  "description": "WhatsApp Multi-Group Relayer Bot",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "node index.js"
+  },
+  "dependencies": {
+    "whatsapp-web.js": "^1.23.0",
+    "qrcode-terminal": "^0.12.0",
+    "fs-extra": "^11.2.0"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}

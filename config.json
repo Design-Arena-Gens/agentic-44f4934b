@@ -1,0 +1,13 @@
+{
+  "groupMapping": {
+    "example_source_group_jid@g.us": "example_destination_group_jid@g.us"
+  },
+  "settings": {
+    "enableLogs": true,
+    "retryAttempts": 3,
+    "retryDelay": 2000,
+    "mediaDownloadTimeout": 60000,
+    "preserveFormatting": true,
+    "forwardReplies": true
+  }
+}
